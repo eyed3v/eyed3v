@@ -5,3 +5,5 @@
 > tel.: +4915568146747
 
 ### _feel_ *free* to _contact_ me at *any* given _time_... !
+
+![frequency](assets/animated_avatar.svg)
