@@ -1,8 +1,8 @@
 # *scripts/executables scaled at your own behalf !*
 ## contact:
-> mail: [eyed3v@keemail.me](mailto:eyed3v@keemail.me)
+> [eyed3v@keemail.me](mailto:eyed3v@keemail.me)
 > 
-> tel.: +4915568146747
+> Service-Hotline: +49 1556 - 681 46 747
 
 ### _feel_ *free* to _contact_ me at *any* given _time_... !
 
