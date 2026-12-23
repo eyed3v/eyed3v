@@ -6,4 +6,4 @@
 
 ### _feel_ *free* to _contact_ me at *any* given _time_... !
 
-![frequency](assets/animated_avatar.svg)
+![frequency](angelic_heart.gif)
